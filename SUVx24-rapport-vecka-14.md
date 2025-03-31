@@ -45,7 +45,9 @@ Projektuppgiften
 gång.
 3. Beskriv kortfattat vad ni producerat sedan förra sessionen:
 A. Hårdvarurelaterat
+  Vi har testat PIR-sensorn och i princip har vi med den redan funktionaliteten som krävs för Frontend och Fullstack att implementera produkten.
 B. Mjukvarurelaterat
+  Vi behöver paketera och skicka sensordata till Fullstacks API när det finns en sådan.
 4. Skriv en kort reflektion baserad på veckans erfarenheter med Chas Challenge-
 arbetet.
 
