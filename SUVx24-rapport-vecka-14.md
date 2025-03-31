@@ -1,16 +1,18 @@
-Mötesprotokoll 
+## Mötesprotokoll 
 2025-03-31 
 Närvaro: Johan, Erik, Jennifer, Oscar, Sabina 
 
+### Komponenter
 * PIR sensor för att känna av passage eller närvaro. Jennifer och Erik har testat sensorn och den verkar uppfylla kraven för projektet.
 * Johan ansvarar för ritning (och skapande av) konsoler, samt eventuellt ett yttre skal? 
 
-Hur är vår bild av projektet utifrån projektplanen?
+### Hur är vår bild av projektet utifrån projektplanen?
 Ingen skärm i rummet. All administration sker i en app.  
 Endast sensor finns i rummet.  
 En server kontrollerar rumsstatus genom sensordata och visar detta i en lista via intranätets webapp.  
+Räcker det här för kursmålen?
 
-Andra funktioner? 
+###Andra funktioner? 
 Hur länge ska ett rum kunna vara tomt innan det markeras som ledigt?  
 Vad är viktigast att mäta för att bedöma rumsstatus?  
 - Ska vi göra många mätningar över tid, och kolla största antalet lågläsningar?  
@@ -18,10 +20,10 @@ Vad är viktigast att mäta för att bedöma rumsstatus?
 Ska luftkvalitetsmätare integreras, är den användbar?  
 - [SGP30, för luftkvalitet](https://www.electrokit.com/luftkvalitetssensor-sgp30-monterad-pa-kort)  
 
-Styrning av ljus?
-- Rummet i Scandic har en Halvar 134W ljusdimmer. Kan man beställa en sån och styra den med Arduinon?  
+### Styrning av ljus?
+- Rummet i Scandic har en Halvar 134W ljusdimmer. Kan man beställa en sån och styra den med Arduinon?
+- Integration i olika ljussystem?
 
-## Uppfyller det här projektet
 
 (Klippt) Rapportmall:
 Veckorapport Chas Challenge
