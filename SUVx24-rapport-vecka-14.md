@@ -6,20 +6,20 @@ Närvaro: Johan, Erik, Jennifer, Oscar, Sabina
 * Johan ansvarar för ritning (och skapande av) konsoler, samt eventuellt ett yttre skal? 
 
 Hur är vår bild av projektet utifrån projektplanen?
-Ingen skärm i rummet. All administration sker i en app. 
-Endast sensor finns i rummet. 
-En server kontrollerar rumsstatus genom sensordata och visar detta i en lista via intranätets webapp.
+Ingen skärm i rummet. All administration sker i en app.  
+Endast sensor finns i rummet.  
+En server kontrollerar rumsstatus genom sensordata och visar detta i en lista via intranätets webapp.  
 
 Andra funktioner? 
-Hur länge ska ett rum kunna vara tomt innan det markeras som ledigt?
-Vad är viktigast att mäta för att bedöma rumsstatus?
-- Ska vi göra många mätningar över tid, och kolla största antalet lågläsningar?
-- Ska vi starta en timer när sensor är låg, med reset vid (tröskelvärde) höga mätningar?
-Ska luftkvalitetsmätare integreras, är den användbar?
-- [SGP30, för luftkvalitet](https://www.electrokit.com/luftkvalitetssensor-sgp30-monterad-pa-kort) 
+Hur länge ska ett rum kunna vara tomt innan det markeras som ledigt?  
+Vad är viktigast att mäta för att bedöma rumsstatus?  
+- Ska vi göra många mätningar över tid, och kolla största antalet lågläsningar?  
+- Ska vi starta en timer när sensor är låg, med reset vid (tröskelvärde) höga mätningar?  
+Ska luftkvalitetsmätare integreras, är den användbar?  
+- [SGP30, för luftkvalitet](https://www.electrokit.com/luftkvalitetssensor-sgp30-monterad-pa-kort)  
 
 Styrning av ljus?
-- Rummet i Scandic har en Halvar 134W ljusdimmer. Kan man beställa en sån och styra den med Arduinon?
+- Rummet i Scandic har en Halvar 134W ljusdimmer. Kan man beställa en sån och styra den med Arduinon?  
 
 ## Uppfyller det här projektet
 
@@ -42,7 +42,8 @@ Projektuppgiften
 2. Beskriv kort vilka utmaningar eller motgångar som uppstått under arbetets
 gång.
 3. Beskriv kortfattat vad ni producerat sedan förra sessionen:
-A. Hårvarurelaterat
+A. Hårdvarurelaterat
 B. Mjukvarurelaterat
 4. Skriv en kort reflektion baserad på veckans erfarenheter med Chas Challenge-
-artbetet.
+arbetet.
+
