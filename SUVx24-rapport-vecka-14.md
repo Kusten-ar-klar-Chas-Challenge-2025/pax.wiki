@@ -18,6 +18,10 @@ Vad är viktigast att mäta för att bedöma rumsstatus?
 Ska luftkvalitetsmätare integreras, är den användbar?
 - [SGP30, för luftkvalitet](https://www.electrokit.com/luftkvalitetssensor-sgp30-monterad-pa-kort) 
 
+Styrning av ljus?
+- Rummet i Scandic har en Halvar 134W ljusdimmer. Kan man beställa en sån och styra den med Arduinon?
+
+## Uppfyller det här projektet
 
 (Klippt) Rapportmall:
 Veckorapport Chas Challenge
