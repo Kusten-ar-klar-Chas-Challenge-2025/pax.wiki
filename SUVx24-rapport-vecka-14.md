@@ -13,7 +13,10 @@ En server kontrollerar rumsstatus genom sensordata och visar detta i en lista vi
 Andra funktioner? 
 Hur länge ska ett rum kunna vara tomt innan det markeras som ledigt?
 Vad är viktigast att mäta för att bedöma rumsstatus?
+- Ska vi göra många mätningar över tid, och kolla största antalet lågläsningar?
+- Ska vi starta en timer när sensor är låg, med reset vid (tröskelvärde) höga mätningar?
 Ska luftkvalitetsmätare integreras, är den användbar?
+- [https://www.electrokit.com/luftkvalitetssensor-sgp30-monterad-pa-kort] SGP30, för luftkvalitet
 
 
 (Klippt) Rapportmall:
