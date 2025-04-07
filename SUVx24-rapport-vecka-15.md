@@ -14,6 +14,7 @@ Policy-diskussion togs upp, konstaterades att det inte faller inom SUVX24 områd
 Fundering på komma ifrån Wifi och istället använda PoE? Skapa en egen klass för nätverksuppkopplingen.
 
 Vi har tagit varsina tasks, har avstämningsmöte imorgon med övriga team. 
+- Jennifer: Nätverksbasklass
 
 Reflektion: 
 Denna vecka har projektet blivit tydligare, som krav från övriga team samt backloggen. 
