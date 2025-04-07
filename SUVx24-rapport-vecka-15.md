@@ -9,7 +9,7 @@ Under dagens boilerroom gick vi igenom avstämningsmötet med Chas Challange-gru
 
 Vi har skapat issues i projektets backlog: https://github.com/orgs/Kusten-ar-klar-Chas-Challenge-2025/projects/2
 
-Policy-diskussion togs upp, konstaterades att det inte faller inom SUVX24 område, men det är bra att ha koll på för helhetsbilden.
+Vi diskuterade hur bokning av rum går till. Implementation av detta faller inte inom SUVX24 område, eller rättare sagt funktionaliteten på IoT-enheterna påverkas inte av hur bokningen går till. Men det är bra att ha koll på för helhetsbilden, och för att vara säkra på att jobba mot samma mål stämmer vi av med de andra grupperna på morgondagens möte.
 
 Fundering på komma ifrån Wifi och istället använda PoE? Skapa en egen klass för nätverksuppkopplingen.
 
