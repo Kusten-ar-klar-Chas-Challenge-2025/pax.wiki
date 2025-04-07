@@ -15,6 +15,7 @@ Fundering på komma ifrån Wifi och istället använda PoE? Skapa en egen klass 
 
 Vi har tagit varsina tasks, har avstämningsmöte imorgon med övriga team. 
 - Jennifer: Nätverksbasklass
+- Oscar: HTTP Svar
 
 Reflektion: 
 Denna vecka har projektet blivit tydligare, som krav från övriga team samt backloggen. 
