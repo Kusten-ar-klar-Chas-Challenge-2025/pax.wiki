@@ -17,6 +17,7 @@ Vi har tagit varsina tasks, har avstämningsmöte imorgon med övriga team.
 - Jennifer: Nätverksbasklass
 - Oscar: HTTP Svar
 - Sabina: Implement WiFi subclass #22
+- Erik: Feature: Measurement state
 
 Reflektion: 
 Denna vecka har projektet blivit tydligare, som krav från övriga team samt backloggen. 
