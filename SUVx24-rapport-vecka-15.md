@@ -1,7 +1,7 @@
 2025-04-07
-Närvaro: Jennifer, Oscar, Erik och Sabina.
-Rapport inskickad av Sabina.
-Checkpoint kl 15:00.
+Närvaro: Jennifer, Oscar, Erik och Sabina.  
+Rapport inskickad av Sabina.  
+Checkpoint kl 15:00.  
 
 Under dagens boilerroom gick vi igenom avstämningsmötet med Chas Challange-gruppen från fredagen.
 - Ett JSON-objekt med aktuell status ska skapas för att lagras i databasen.
