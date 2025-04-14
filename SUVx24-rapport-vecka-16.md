@@ -1,6 +1,6 @@
 2025-04-14 Närvarande: Jennifer, Oscar, Sabina, Erik, Johan
 Erik och Jennifer behövde avvika vid 10 för att gå på en mässa på Chalmers. Johan hade tid hos BVC kl 11.
-Rapport inskickad av: 
+Rapport inskickad av: Sabina
 Checkpoint 15.00
 
 
