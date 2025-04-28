@@ -14,9 +14,8 @@ Alla på plats, kul!
 ○ Planen har ändrats lite pga oförutsedda privata händelser och leveranstider
 ○ Vi hade vecka 16 som plan för MVP, nu är det vecka 18 och vi har de flesta
 komponenterna på plats för att få ihop MVP
-○ Vi saknar luftkvalitetssensor, men det är bara för datan som ska skickas, den
+○ Vi saknar luftkvalitetssensor, men det är bara för datan som ska skickas, den kan vi mocka så länge
 ```
-# kan vi mocka så länge
 
 # Projektuppgiften:
 
