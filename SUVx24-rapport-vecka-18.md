@@ -1,5 +1,4 @@
-**Närvarande:** Jennifer, Oscar, Sabina, Erik, Johan  
-**Checkpoint:** 15.00
+**Närvarande:** Jennifer, Oscar, Sabina, Erik, Johan <p align ="right"> **Checkpoint:** 15.00 </p>
 Rapport inskickad av: Sabina
 
 Alla på plats, kul!
