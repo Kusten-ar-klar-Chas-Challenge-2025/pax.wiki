@@ -12,3 +12,7 @@ Sabina vabbar
   * Hårdvara:
   * Mjukvara:
 * Reflektion:
+
+
+
+[Länk till dokument](https://docs.google.com/document/d/1yVH5uxGypKG1p7IkqNgKSfUaFrdGpFxiO0Yfv_eFneY/edit?tab=t.0) 
