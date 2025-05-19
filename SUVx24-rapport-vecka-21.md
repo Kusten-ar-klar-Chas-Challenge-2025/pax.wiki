@@ -16,8 +16,6 @@ Det fungerar bra, varje tisdag går det flesta från alla grupper igenom vad som
 Allt som allt väldigt bra samarbete.  
 
 ## Projektuppgiften
-### Beskriv kort vilka framsteg ni gjort sedan förra projektsessionen:  
-Vi har skickat data till backend servern som är klar sedan förra veckan.  
 
 ### Beskriv kort vilka utmaningar eller motgångar som uppstått under arbetets gång.  
 Det är svårt att hålla dokumentation uppdaterad.   
