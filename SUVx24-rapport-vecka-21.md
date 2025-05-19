@@ -1,7 +1,7 @@
-**Närvarande:** Jennifer, Oscar, Erik, Johan
-Sabina VAB.
-Checkpoint: 15.00
-Rapport inskickad av: Johan
+**Närvarande:** Jennifer, Oscar, Erik, Johan  
+**Frånvarade:** Sabina VAB.  
+Checkpoint: 15.00  
+Rapport inskickad av: Johan  
 
 ## Arbetsstruktur
 Beskriv kort hur ni disponerade arbetet. Har ni gjort några justeringar i er arbetsstruktur?
