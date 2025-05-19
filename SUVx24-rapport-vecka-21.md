@@ -25,10 +25,12 @@ Det är svårt att hålla dokumentation uppdaterad.
 Svaret från servern är mockad så vi har svårt att veta om det vi har skickat är rätt eller fel data, vi ska gå igenom det här med resten av projektgruppen under tisdagen.  
 
 ### Beskriv kortfattat vad ni producerat sedan förra sessionen:  
-En implementering för DHT11 (temperatur- och fuktighetsmätare) som ska representera rummets nuvarande temperatur och fuktighet.  
-En implementering av Adafruit SGP 30 (gas sensor) som ska representera CO2 värdet i rummet.  
-Mergat in hela IoT mapen pax-repots main branch för enkelt kunna länka till alla delar av produkten.  
+Implementering för DHT11 (temperatur- och fuktighetsmätare) som ska representera rummets nuvarande temperatur och fuktighet.
+Implementering av Adafruit SGP 30 (gas sensor) som ska representera CO2 värdet i rummet.
+Mergat in hela IoT mapen pax-repots main branch för enkelt kunna länka till alla delar av produkten.
 
-#### Skriv en kort reflektion baserad på veckans erfarenheter med Chas Challenge - arbetet.
- *
+#### Skriv en kort reflektion baserad på veckans erfarenheter med Chas Challenge - arbetet.  
+Vi går framåt och ser fram emot den slutliga integreringen med backend/frontend och hoppas att det ska fungera någorlunda problemfritt.  
+
+
 
